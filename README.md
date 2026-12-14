@@ -14,4 +14,8 @@ My LeetCode solutions in C++ as part of the Striver A2Z DSA journey.
 |  |
 | ------- |
 | [2491-smallest-even-multiple](https://github.com/aditya-717/LeetCode-Solutions/tree/master/2491-smallest-even-multiple) |
+## String
+|  |
+| ------- |
+| [1205-defanging-an-ip-address](https://github.com/aditya-717/LeetCode-Solutions/tree/master/1205-defanging-an-ip-address) |
 <!---LeetCode Topics End-->
