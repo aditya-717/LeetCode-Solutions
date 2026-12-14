@@ -7,4 +7,9 @@ My LeetCode solutions in C++ as part of the Striver A2Z DSA journey.
 |  |
 | ------- |
 | [2383-add-two-integers](https://github.com/aditya-717/LeetCode-Solutions/tree/master/2383-add-two-integers) |
+| [2491-smallest-even-multiple](https://github.com/aditya-717/LeetCode-Solutions/tree/master/2491-smallest-even-multiple) |
+## Number Theory
+|  |
+| ------- |
+| [2491-smallest-even-multiple](https://github.com/aditya-717/LeetCode-Solutions/tree/master/2491-smallest-even-multiple) |
 <!---LeetCode Topics End-->
