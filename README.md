@@ -7,6 +7,7 @@ My LeetCode solutions in C++ as part of the Striver A2Z DSA journey.
 |  |
 | ------- |
 | [1406-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/aditya-717/LeetCode-Solutions/tree/master/1406-subtract-the-product-and-sum-of-digits-of-an-integer) |
+| [1444-number-of-steps-to-reduce-a-number-to-zero](https://github.com/aditya-717/LeetCode-Solutions/tree/master/1444-number-of-steps-to-reduce-a-number-to-zero) |
 | [2383-add-two-integers](https://github.com/aditya-717/LeetCode-Solutions/tree/master/2383-add-two-integers) |
 | [2491-smallest-even-multiple](https://github.com/aditya-717/LeetCode-Solutions/tree/master/2491-smallest-even-multiple) |
 | [2752-sum-multiples](https://github.com/aditya-717/LeetCode-Solutions/tree/master/2752-sum-multiples) |
@@ -19,4 +20,8 @@ My LeetCode solutions in C++ as part of the Striver A2Z DSA journey.
 |  |
 | ------- |
 | [1205-defanging-an-ip-address](https://github.com/aditya-717/LeetCode-Solutions/tree/master/1205-defanging-an-ip-address) |
+## Bit Manipulation
+|  |
+| ------- |
+| [1444-number-of-steps-to-reduce-a-number-to-zero](https://github.com/aditya-717/LeetCode-Solutions/tree/master/1444-number-of-steps-to-reduce-a-number-to-zero) |
 <!---LeetCode Topics End-->
