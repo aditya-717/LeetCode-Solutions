@@ -6,6 +6,7 @@ My LeetCode solutions in C++ as part of the Striver A2Z DSA journey.
 ## Math
 |  |
 | ------- |
+| [1406-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/aditya-717/LeetCode-Solutions/tree/master/1406-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [2383-add-two-integers](https://github.com/aditya-717/LeetCode-Solutions/tree/master/2383-add-two-integers) |
 | [2491-smallest-even-multiple](https://github.com/aditya-717/LeetCode-Solutions/tree/master/2491-smallest-even-multiple) |
 | [2752-sum-multiples](https://github.com/aditya-717/LeetCode-Solutions/tree/master/2752-sum-multiples) |
