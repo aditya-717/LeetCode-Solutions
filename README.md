@@ -6,6 +6,7 @@ My LeetCode solutions in C++ as part of the Striver A2Z DSA journey.
 ## Math
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/aditya-717/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [1406-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/aditya-717/LeetCode-Solutions/tree/master/1406-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1444-number-of-steps-to-reduce-a-number-to-zero](https://github.com/aditya-717/LeetCode-Solutions/tree/master/1444-number-of-steps-to-reduce-a-number-to-zero) |
 | [2383-add-two-integers](https://github.com/aditya-717/LeetCode-Solutions/tree/master/2383-add-two-integers) |
@@ -15,6 +16,7 @@ My LeetCode solutions in C++ as part of the Striver A2Z DSA journey.
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/aditya-717/LeetCode-Solutions/tree/master/0258-add-digits) |
 | [2491-smallest-even-multiple](https://github.com/aditya-717/LeetCode-Solutions/tree/master/2491-smallest-even-multiple) |
 ## String
 |  |
@@ -24,4 +26,8 @@ My LeetCode solutions in C++ as part of the Striver A2Z DSA journey.
 |  |
 | ------- |
 | [1444-number-of-steps-to-reduce-a-number-to-zero](https://github.com/aditya-717/LeetCode-Solutions/tree/master/1444-number-of-steps-to-reduce-a-number-to-zero) |
+## Simulation
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/aditya-717/LeetCode-Solutions/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
