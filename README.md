@@ -23,6 +23,7 @@ My LeetCode solutions in C++ as part of the Striver A2Z DSA journey.
 |  |
 | ------- |
 | [0058-length-of-last-word](https://github.com/aditya-717/LeetCode-Solutions/tree/master/0058-length-of-last-word) |
+| [0125-valid-palindrome](https://github.com/aditya-717/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 | [0742-to-lower-case](https://github.com/aditya-717/LeetCode-Solutions/tree/master/0742-to-lower-case) |
 | [1205-defanging-an-ip-address](https://github.com/aditya-717/LeetCode-Solutions/tree/master/1205-defanging-an-ip-address) |
 ## Bit Manipulation
@@ -33,4 +34,8 @@ My LeetCode solutions in C++ as part of the Striver A2Z DSA journey.
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/aditya-717/LeetCode-Solutions/tree/master/0258-add-digits) |
+## Two Pointers
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/aditya-717/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 <!---LeetCode Topics End-->
